@@ -52,6 +52,7 @@ unzip -o -q ecoli_k12.zip -d ecoli_download
 cp ecoli_download/ncbi_dataset/data/GCF_000005845.2/*_genomic.fna ecoli_k12.fna
 ls -lh ecoli_k12.fna
 
+
 # YANG SEHARUSNYA KAMU LIHAT
 #   File bernama ecoli_k12.fna, berukuran sekitar 4,5 MB.
 #   File ini juga muncul di daftar file sebelah kiri, di dalam folder week2.
